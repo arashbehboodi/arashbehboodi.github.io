@@ -359,6 +359,9 @@ hr {
 }
 
 .social-link {
+  gap: 0.35rem;
+  padding: 0.35rem 0.65rem;
+  font-size: 0.875rem;
   background: rgba(200, 58, 44, 0.08);
   color: var(--accent-deep);
   font-weight: 700;
@@ -372,7 +375,12 @@ hr {
 }
 
 .social-link .fa {
-  font-size: 1rem;
+  font-size: 0.75rem;
+}
+
+.social-link .x-icon {
+  width: 0.75rem;
+  height: 0.75rem;
 }
 
 .section-card,
@@ -708,8 +716,7 @@ h4 {
     width: min(72vw, 240px);
   }
 
-  .button-link,
-  .social-link {
+  .button-link {
     width: 100%;
     justify-content: center;
   }
